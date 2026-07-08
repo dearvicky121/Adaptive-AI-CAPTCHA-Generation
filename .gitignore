@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+venv/
+env/
+.venv/
+
+# Flask / DB
+instance/
+database/*.db
+database/*.sqlite3
+
+# AI models & dataset (regenerate via ai/dataset_generator.py + ai/train.py)
+models/*.h5
+models/model_metadata.json
+dataset/train/
+dataset/test/
+dataset/labels.json
+
+# Reports
+reports/generated/*
+!reports/generated/.gitkeep
+
+# Env
+.env
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.log
